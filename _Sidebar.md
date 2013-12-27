@@ -6,3 +6,8 @@
 * [[WPT_Setup]]
 * [[WPT_Admin]]
 * [[WPT_Options]]
+
+### Integrations
+* [[Timber]]
+* [[Pods Framework]]
+* [[W3 Total Cache]]
