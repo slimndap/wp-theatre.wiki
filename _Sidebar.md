@@ -1,3 +1,8 @@
+### Getting started
+
+* [[Wordpress users]]
+* [[Theme developers]]
+
 ### Object Reference
 * [[WP_Theatre]]
 * [[WPT_Seasons]]
