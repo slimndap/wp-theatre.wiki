@@ -1,5 +1,12 @@
 ## Events vs. productions
 
+Theatre uses _productions_ to group your _events_. 
+Each production has it's own page and can have one or more events. 
+Events don't have their own pages. They only appear on pages with event listings.
+
+So if you run a theatre then 'The Sound Of Music' is a _production_ and the show this weekend is an _event_.
+If you're a musician then your band is a _production_ and your gigs are the _events_.
+
 ## Upcoming events
 
 To add a listing with all upcoming events to your Wordpress website:
