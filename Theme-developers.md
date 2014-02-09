@@ -30,7 +30,7 @@ You can also use the [WPT_Production](WPT_Production) class to add an event list
     $production = new WPT_Production();
     $production->render_events();
 
-Or, for even more flexibility:
+Or generate your own listing:
 
     $production = new WPT_Production();
     foreach ($productions->get_events as $event) {
