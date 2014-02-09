@@ -1,6 +1,6 @@
 ### Getting started
 
-* [[Wordpress users]]
+* [[Website owners]]
 * [[Theme developers]]
 
 ### Object Reference
