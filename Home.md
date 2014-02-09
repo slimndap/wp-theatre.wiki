@@ -1,1 +1,4 @@
-Welcome to the wp-theatre wiki!
+## Getting started
+
+* [Website owners](Website_owners)
+* [Theme developers](Theme_developers)
