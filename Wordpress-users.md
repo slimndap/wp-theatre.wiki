@@ -4,5 +4,5 @@ Every production gets it's own front end page. This page looks exactly the same 
 
 You have two options:
 
-1. Check 'Show events on production page' on the Theatre settings page in the Wordpress admin. The listing is added to the bottom of the content of the production.
-1. Add the `[wpt_production_events]` shortcode to the content of the production.
+* Check 'Show events on production page' on the Theatre settings page in the Wordpress admin. The listing is added to the bottom of the content of the production.
+* Add the `[wpt_production_events]` shortcode to the content of the production.
