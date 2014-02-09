@@ -31,7 +31,7 @@ You can limit the size of the lists in the corresponding widget's settings.
 
 ## Production pages
 
-Every production gets it's own front end page. This page looks exactly the same as regular posts. However, you can add a listing of all the events for the current production to the page. 
+Production pages look exactly the same as regular post pages. However, you can add a listing of all the events for the current production to the page. 
 
 You have two options:
 
