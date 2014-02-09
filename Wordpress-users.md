@@ -12,9 +12,10 @@ To add a listing with all upcoming events to your Wordpress website:
 It is also possible to paginate the listing by month by altering the shortcode a bit:
 
     [wp_theatre_events paged=1]
+
 ### Widgets
 
-Theatre also comes with two widget to show your upcoming events in the sidebar:
+Theatre also comes with two widgets to show your upcoming events in the sidebar:
 
 * Theatre Events: a list of upcoming events. 
 * Theatre Productions: a list of productions with upcoming events. 
