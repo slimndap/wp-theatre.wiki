@@ -37,3 +37,9 @@ You have two options:
 
 * Check 'Show events on production page' on the Theatre settings page in the Wordpress admin. The listing is added to the bottom of the content of the production.
 * Add the `[wpt_production_events]` shortcode to the content of the production.
+
+Sometimes you just want to show a tickets button for one of your events. You can use the follwoing shortcode for this:
+
+    [wpt_event_ticket_button id=123]
+
+Where '123' is the ID of your event.
