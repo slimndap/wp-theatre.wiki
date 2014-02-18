@@ -18,7 +18,9 @@ To add a listing with all upcoming events to your Wordpress website:
 
 It is also possible to paginate the listing by month by altering the shortcode a bit:
 
-    [wp_theatre_events paged=1]
+    [wpt_events paged=1]
+
+See: [[Shortcodes]]
 
 ### Widgets
 
@@ -43,3 +45,5 @@ Sometimes you just want to show a tickets button for one of your events. You can
     [wpt_event_ticket_button id=123]
 
 Where '123' is the ID of your event.
+
+See: [[Shortcodes]]
