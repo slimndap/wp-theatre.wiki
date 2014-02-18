@@ -40,7 +40,7 @@ Show the first 10 upcoming events:
 
 ## Production event listing
 
-Lists all upcoming events for a production.
+Lists all upcoming events for a production. Can be used on the page of a production.
 
 The listing includes microdata which is used by Google to index your events.
 
@@ -48,6 +48,8 @@ The listing includes microdata which is used by Google to index your events.
 
 * `fields {comma seperated list of fields}` Fields that should be included in the event listing. Default `title,remark,datetime,location`.
 * `hide {comma seperated list of fields}` Fields that should be hidden. The field is not visibile in the browser, but still included in the output. This way Google can still index the field. 
+
+Show all upcoming events for the current production:
 
     [wpt_production_events]
 
