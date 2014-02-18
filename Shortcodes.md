@@ -4,7 +4,7 @@ Theatre comes with several shortcodes which can be used to insert content inside
 
 Lists all upcoming events. 
 
-The listing includes microdata whcich is ued by Google to index your events.
+The listing includes microdata which is used by Google to index your events.
 
 ### Arguments
 
@@ -16,7 +16,7 @@ The listing includes microdata whcich is ued by Google to index your events.
 
 Show all upcoming events:
 
-    [wpt_events limit="10"]
+    [wpt_events]
 
 Show all upcoming events, grouped by month:
 
@@ -37,4 +37,17 @@ Show all upcoming events with the event title, date and location (hidig the loca
 Show the first 10 upcoming events:
 
     [wpt_events limit="10"]
+
+## Production event listing
+
+Lists all upcoming events for a production.
+
+The listing includes microdata which is used by Google to index your events.
+
+### Arguments
+
+* `fields {comma seperated list of fields}` Fields that should be included in the event listing. Default `title,remark,datetime,location`.
+* `hide {comma seperated list of fields}` Fields that should be hidden. The field is not visibile in the browser, but still included in the output. This way Google can still index the field. 
+
+    [wpt_production_events]
 
