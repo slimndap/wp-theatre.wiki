@@ -2,6 +2,7 @@
 
 * [[Website owners]]
 * [[Theme developers]]
+* [[Shortcodes]]
 
 ### Object Reference
 * [[WP_Theatre]]
