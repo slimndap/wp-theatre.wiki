@@ -12,7 +12,7 @@ The listing includes microdata which is used by Google to index your events.
 * `grouped {true or false}` Group events by month. If set to `true` a month header is added at the start of each month. Default `false`.
 * `fields {comma seperated list of fields}` Fields that should be included in the event listing. Default `title,remark,datetime,location`.
 * `hide {comma seperated list of fields}` Fields that should be hidden. The field is not visibile in the browser, but still included in the output. This way Google can still index the field. 
-* limit {number} The maximum number of events to show. No maximum when left emepty.
+* `limit {number}` The maximum number of events to show. No maximum when left emepty.
 
 Show all upcoming events:
 
@@ -77,7 +77,7 @@ The listing includes microdata which is used by Google to index your events.
 * `grouped {true or false}` Group events by season. If set to `true` a season header is added at the start of each season. Default `false`.
 * `upcoming {true or false}` Only show productions that have upcoming events. Default `false`.
 * `fields {comma seperated list of fields}` Fields that should be included in the event listing. Default `title,dates,cities`.
-* limit {number} The maximum number of productions to show. No maximum when left empty.
+* `limit {number}` The maximum number of productions to show. No maximum when left empty.
 
 Show all productions:
 
