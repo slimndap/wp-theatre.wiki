@@ -38,7 +38,7 @@ Show all upcoming events with the event title, date and location (excluding the 
 
     [wpt_events fields="title,datetime,location"]
 
-Show all upcoming events with the event title, date and location (hidig the location and excluding the remark):
+Show all upcoming events with the event title, date and location (hiding the location and excluding the remark):
 
     [wpt_events fields="title,datetime,location" hide="location"]
 
@@ -81,8 +81,8 @@ The listing includes microdata which is used by Google to index your events.
 
 ### Arguments
 
-* `paginateby {month and/or category}` Paginate by month and/or category. If set a month and/or category navigation is added to the top of the listing. Default  `<empty>`.
-* `groupby {month or category}` Group by month or category. If set a month or category header is added at the start of each group. Default `<empty>`.
+* `paginateby {season and/or category}` Paginate by season and/or category. If set a season and/or category navigation is added to the top of the listing. Default  `<empty>`.
+* `groupby {season or category}` Group by season or category. If set a season or category header is added at the start of each group. Default `<empty>`.
 * `upcoming {true or false}` Only show productions that have upcoming events. Default `false`.
 * `fields {comma seperated list of fields}` Fields that should be included in the event listing. Default `title,dates,cities`.
 * `limit {number}` The maximum number of productions to show. No maximum when left empty.
@@ -97,11 +97,15 @@ Show all upcoming productions:
 
 Show all productions, grouped by season:
 
-    [wpt_productions upcoming grouped="1"]
+    [wpt_productions upcoming groupby="season"]
 
 Show all productions, paginated by season:
 
-    [wpt_productions paged="1"]
+    [wpt_productions paginateby="season"]
+
+Show all productions, paginated by season and grouped by category:
+
+    [wpt_productions paginateby="season" groupby="category"]
 
 Show all upcoming events with the production title and summary:
 
