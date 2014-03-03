@@ -8,8 +8,8 @@ The listing includes microdata which is used by Google to index your events.
 
 ### Arguments
 
-* `paged {true or false}` Paginate events by month. If set to `true` a month-navigation is added to the top of the listing. Default `false`.
-* `grouped {true or false}` Group events by month. If set to `true` a month header is added at the start of each month. Default `false`.
+* `paginateby {month and/or category}` Paginate by month and/or category. If set a month and/or category navigation is added to the top of the listing. Default  `<empty>`.
+* `groupby {month or category}` Group by month or category. If set a month or category header is added at the start of each group. Default `<empty>`.
 * `fields {comma seperated list of fields}` Fields that should be included in the event listing. Default `title,remark,datetime,location`.
 * `hide {comma seperated list of fields}` Fields that should be hidden. The field is not visibile in the browser, but still included in the output. This way Google can still index the field. 
 * `limit {number}` The maximum number of events to show. No maximum when left emepty.
@@ -20,11 +20,19 @@ Show all upcoming events:
 
 Show all upcoming events, grouped by month:
 
-    [wpt_events grouped="1"]
+    [wpt_events groupby="month"]
 
-Show all upcoming events, paginated by month:
+Show all upcoming events, paginated by category:
 
-    [wpt_events paged="1"]
+    [wpt_events paginateby="category"]
+
+Show all upcoming events, paginated by category and month:
+
+    [wpt_events paginateby="category,month"]
+
+Show all upcoming events, paginated by month and grouped by category:
+
+    [wpt_events paginateby="month" groupby="category"]
 
 Show all upcoming events with the event title, date and location (excluding the remark):
 
@@ -73,8 +81,8 @@ The listing includes microdata which is used by Google to index your events.
 
 ### Arguments
 
-* `paged {true or false}` Paginate events by season. If set to `true` a season-navigation is added to the top of the listing. Only productions that are linked to a season will appear in the list. Default `false`.
-* `grouped {true or false}` Group events by season. If set to `true` a season header is added at the start of each season. Default `false`.
+* `paginateby {month and/or category}` Paginate by month and/or category. If set a month and/or category navigation is added to the top of the listing. Default  `<empty>`.
+* `groupby {month or category}` Group by month or category. If set a month or category header is added at the start of each group. Default `<empty>`.
 * `upcoming {true or false}` Only show productions that have upcoming events. Default `false`.
 * `fields {comma seperated list of fields}` Fields that should be included in the event listing. Default `title,dates,cities`.
 * `limit {number}` The maximum number of productions to show. No maximum when left empty.
