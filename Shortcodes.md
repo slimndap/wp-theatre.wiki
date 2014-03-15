@@ -27,6 +27,8 @@ Available fields:
 * tickets
 * duration
 
+### Examples
+
 Show all upcoming events:
 
     [wpt_events]
@@ -46,14 +48,6 @@ Show all upcoming events, paginated by category and month:
 Show all upcoming events, paginated by month and grouped by category:
 
     [wpt_events paginateby="month" groupby="category"]
-
-Show all upcoming events with the event title, date and location (excluding the remark):
-
-    [wpt_events fields="title,datetime,location"]
-
-Show all upcoming events with the event title, date and location (hiding the location and excluding the remark):
-
-    [wpt_events fields="title,datetime,location" hide="location"]
 
 Show the first 10 upcoming events:
 
