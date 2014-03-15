@@ -2,7 +2,9 @@ Theatre comes with several shortcodes which can be used to insert content inside
 
 ## Event listing
 
-Lists all upcoming events. 
+Lists all upcoming events:
+
+    [wpt_events]
 
 The listing includes microdata which is used by Google to index your events.
 
@@ -34,11 +36,7 @@ Available fields:
 * `{{tickets}}`
 * `{{duration}}`
 
-### Examples
-
-Show all upcoming events:
-
-    [wpt_events]
+### More examples
 
 Show all upcoming events, grouped by month:
 
