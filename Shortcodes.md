@@ -6,8 +6,6 @@ Lists all upcoming events:
 
     [wpt_events]
 
-The listing includes microdata which is used by Google to index your events.
-
 ### Arguments
 
 * `paginateby {month and/or category}` Paginate by month and/or category. If set a month and/or category navigation is added to the top of the listing. Default  `<empty>`.
@@ -66,8 +64,6 @@ Lists all upcoming events for a production:
 
 Can be used on the page of a production.
 
-The listing includes microdata which is used by Google to index your events.
-
 ### Template
 
 The event listing uses the same default template and fields as the regular [event listing](#event-listing). You can use an enclosing shortcode to add your own template:
@@ -92,8 +88,6 @@ Example:
 Lists all productions:
 
     [wpt_productions]
-
-The listing includes microdata which is used by Google to index your events.
 
 ### Arguments
 
