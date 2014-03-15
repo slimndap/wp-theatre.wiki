@@ -60,18 +60,20 @@ Show the first 10 upcoming events:
 
 ## Production event listing
 
-Lists all upcoming events for a production. Can be used on the page of a production.
+Lists all upcoming events for a production:
+
+    [wpt_production_events]
+
+Can be used on the page of a production.
 
 The listing includes microdata which is used by Google to index your events.
 
-### Arguments
+### Template
 
-* `fields {comma seperated list of fields}` Fields that should be included in the event listing. Default `title,remark,datetime,location`.
-* `hide {comma seperated list of fields}` Fields that should be hidden. The field is not visibile in the browser, but still included in the output. This way Google can still index the field. 
+The event listing uses the same default template and fields as the regular [event listing](#event-listing). You can use an enclosing shortcode to add your own template:
 
-Example:
+    [wpt_production_events]{{remark}} {{datetime}} {{location}} {{tickets}}[/wpt_production_events]
 
-    [wpt_production_events]
 
 ## Event ticket link
 
@@ -87,7 +89,9 @@ Example:
 
 ## Production listing
 
-Lists all productions. 
+Lists all productions:
+
+    [wpt_productions]
 
 The listing includes microdata which is used by Google to index your events.
 
@@ -96,12 +100,28 @@ The listing includes microdata which is used by Google to index your events.
 * `paginateby {season and/or category}` Paginate by season and/or category. If set a season and/or category navigation is added to the top of the listing. Default  `<empty>`.
 * `groupby {season or category}` Group by season or category. If set a season or category header is added at the start of each group. Default `<empty>`.
 * `upcoming {true or false}` Only show productions that have upcoming events. Default `false`.
-* `fields {comma seperated list of fields}` Fields that should be included in the event listing. Default `title,dates,cities`.
 * `limit {number}` The maximum number of productions to show. No maximum when left empty.
 
-Show all productions:
+### Template
 
-    [wpt_productions]
+The event listing uses a template to generate the HTML for each event. The default template is:
+
+    {{thumbnail}} {{title}} {{dates}} {{cities}}
+
+It is possible to use your own template by using an enclosing shortcode:
+
+    [wpt_productions]<h3>{{title}}</h3><p>{{datese}}}<br />{{cities}}</p>[/wpt_productions]
+
+Available fields:
+
+* `{{thumbnail}}`
+* `{{title}}`
+* `{{dates}}`
+* `{{cities}}`
+* `{{excerpt}}`
+* `{{summary}}`
+
+### More examples
 
 Show all upcoming productions:
 
