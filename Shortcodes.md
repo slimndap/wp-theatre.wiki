@@ -14,19 +14,23 @@ The listing includes microdata which is used by Google to index your events.
 
 ### Template
 
-* `template {string}` Template used to generate the HTML. Default `{{thumbnail}} {{title}} {{remark}} {{datetime}} {{location}} {{tickets}}`.
+The event listing uses a template to generate the HTML for each event. The default template is:
+
+    {{thumbnail}} {{title}} {{remark}} {{datetime}} {{location}} {{tickets}}
+
+It is possible to use your own template by using an enclosing shortcode.
 
 Available fields:
 
-* thumbnail
-* title
-* remark
-* date
-* time
-* datetime
-* location
-* tickets
-* duration
+* `{{thumbnail}}`
+* `{{title}}`
+* `{{remark}}`
+* `{{date}}`
+* `{{time}}`
+* `{{datetime}}`
+* `{{location}}`
+* `{{tickets}}`
+* `{{duration}}`
 
 ### Examples
 
