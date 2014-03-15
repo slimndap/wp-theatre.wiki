@@ -10,10 +10,11 @@ The listing includes microdata which is used by Google to index your events.
 
 * `paginateby {month and/or category}` Paginate by month and/or category. If set a month and/or category navigation is added to the top of the listing. Default  `<empty>`.
 * `groupby {month or category}` Group by month or category. If set a month or category header is added at the start of each group. Default `<empty>`.
-* `limit {number}` The maximum number of events to show. No maximum when left emepty.
-* `template {string}` Template used to generate the HTML. Default `{{thumbnail}} {{title}} {{remark}} {{datetime}} {{location}} {{tickets}}`.
+* `limit {number}` The maximum number of events to show. No maximum when left empty.
 
 ### Template
+
+* `template {string}` Template used to generate the HTML. Default `{{thumbnail}} {{title}} {{remark}} {{datetime}} {{location}} {{tickets}}`.
 
 Available fields:
 
