@@ -11,6 +11,7 @@ Lists all upcoming events:
 * `paginateby {month and/or category}` Paginate by month and/or category. If set a month and/or category navigation is added to the top of the listing. Default  `<empty>`.
 * `groupby {month or category}` Group by month or category. If set a month or category header is added at the start of each group. Default `<empty>`.
 * `limit {number}` The maximum number of events to show. No maximum when left empty.
+* `season {number}` The ID of a season. Only show events that belong to production of a particular season.  Default `<empty>`.
 
 ### Template
 
@@ -95,6 +96,7 @@ Lists all productions:
 * `groupby {season or category}` Group by season or category. If set a season or category header is added at the start of each group. Default `<empty>`.
 * `upcoming {true or false}` Only show productions that have upcoming events. Default `false`.
 * `limit {number}` The maximum number of productions to show. No maximum when left empty.
+* `season {number}` The ID of a season. Only show productions of a particular season.  Default `<empty>`.
 
 ### Template
 
