@@ -19,7 +19,7 @@ Lists all upcoming events:
 
 The event listing uses a template to generate the HTML for each event. The default template is:
 
-    {{thumbnail}} {{title}} {{remark}} {{datetime}} {{location}} {{tickets}}
+    {{thumbnail|permalink}} {{title|permalink}} {{remark}} {{datetime}} {{location}} {{tickets}}
 
 It is possible to use your own template by using an enclosing shortcode:
 
@@ -109,7 +109,7 @@ Lists all productions:
 
 The event listing uses a template to generate the HTML for each event. The default template is:
 
-    {{thumbnail}} {{title}} {{dates}} {{cities}}
+    {{thumbnail|permalink}} {{title|permalink}} {{dates}} {{cities}}
 
 It is possible to use your own template by using an enclosing shortcode:
 
