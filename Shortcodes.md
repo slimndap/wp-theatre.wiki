@@ -13,7 +13,7 @@ Lists all upcoming events:
 * `limit {number}` The maximum number of events to show. No maximum when left empty.
 * `production {number}` The ID of a production. Only show events that belong to a particular production.  Default `<empty>`.
 * `season {number}` The ID of a season. Only show events that belong to aproduction of a particular season.  Default `<empty>`.
-* `category` {string}` An array of category names (slugs). Only show events that belong to a production within certain categories. Default `<emtpy>`.
+* `category {string}` An array of category names (slugs). Only show events that belong to a production within certain categories. Default `<emtpy>`.
 
 ### Template
 
@@ -103,7 +103,7 @@ Lists all productions:
 * `upcoming {true or false}` Only show productions that have upcoming events. Default `false`.
 * `limit {number}` The maximum number of productions to show. No maximum when left empty.
 * `season {number}` The ID of a season. Only show productions of a particular season.  Default `<empty>`.
-* `category` {string}` An array of category names (slugs). Only show productions within certain categories. Default `<emtpy>`.
+* `category {string}` An array of category names (slugs). Only show productions within certain categories. Default `<emtpy>`.
 
 ### Template
 
