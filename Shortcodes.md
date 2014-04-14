@@ -12,7 +12,8 @@ Lists all upcoming events:
 * `groupby {month or category}` Group by month or category. If set a month or category header is added at the start of each group. Default `<empty>`.
 * `limit {number}` The maximum number of events to show. No maximum when left empty.
 * `production {number}` The ID of a production. Only show events that belong to a particular production.  Default `<empty>`.
-* `season {number}` The ID of a season. Only show events that belong to production of a particular season.  Default `<empty>`.
+* `season {number}` The ID of a season. Only show events that belong to aproduction of a particular season.  Default `<empty>`.
+* `category` {string}` An array of category names (slugs). Only show events that belong to a production within certain categories. Default `<emtpy>`.
 
 ### Template
 
@@ -58,6 +59,10 @@ Show the first 10 upcoming events:
 
     [wpt_events limit="10"]
 
+Show events in the drama and music categories:
+
+    [wpt_events category="drama,music"]
+
 ## Production event listing
 
 Lists all upcoming events for a production:
@@ -98,6 +103,7 @@ Lists all productions:
 * `upcoming {true or false}` Only show productions that have upcoming events. Default `false`.
 * `limit {number}` The maximum number of productions to show. No maximum when left empty.
 * `season {number}` The ID of a season. Only show productions of a particular season.  Default `<empty>`.
+* `category` {string}` An array of category names (slugs). Only show productions within certain categories. Default `<emtpy>`.
 
 ### Template
 
@@ -143,3 +149,7 @@ Show all upcoming events with the production title and summary:
 Show the first 10 upcoming productions:
 
     [wpt_productions limit="10"]
+
+Show productions in the drama and music categories:
+
+    [wpt_productions category="drama,music"]
