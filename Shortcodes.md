@@ -37,6 +37,9 @@ Available fields:
 * `{{tickets}}`
 * `{{duration}}`
 
+To turn a field into a link, you can add a permalink filter to the placeholder:
+
+    {{title|permalink}}
 ### More examples
 
 Show all upcoming events, grouped by month:
@@ -123,6 +126,10 @@ Available fields:
 * `{{cities}}`
 * `{{excerpt}}`
 * `{{summary}}`
+
+To turn a field into a link, you can add a permalink filter to the placeholder:
+
+    {{title|permalink}}
 
 ### More examples
 
