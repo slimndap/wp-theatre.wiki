@@ -27,15 +27,18 @@ It is possible to use your own template by using an enclosing shortcode:
 
 Available fields:
 
-* `{{thumbnail}}`
-* `{{title}}`
-* `{{remark}}`
+* `{{categories}}`
+* `{{content}}`
 * `{{date}}`
-* `{{time}}`
 * `{{datetime}}`
-* `{{location}}`
-* `{{tickets}}`
 * `{{duration}}`
+* `{{excerpt}}`
+* `{{location}}`
+* `{{remark}}`
+* `{{thumbnail}}`
+* `{{tickets}}`
+* `{{time}}`
+* `{{title}}`
 
 To turn a field into a link, you can add a permalink filter to the placeholder:
 
@@ -120,11 +123,13 @@ It is possible to use your own template by using an enclosing shortcode:
 
 Available fields:
 
+* `{{categories}}`
+* `{{cities}}`
+* `{{content}}`
+* `{{dates}}`
+* `{{excerpt}}`
 * `{{thumbnail}}`
 * `{{title}}`
-* `{{dates}}`
-* `{{cities}}`
-* `{{excerpt}}`
 * `{{summary}}`
 
 To turn a field into a link, you can add a permalink filter to the placeholder:
