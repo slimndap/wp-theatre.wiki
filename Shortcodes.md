@@ -8,8 +8,8 @@ Lists all upcoming events:
 
 ### Arguments
 
-* `paginateby {month and/or category}` Paginate by month and/or category. If set a month and/or category navigation is added to the top of the listing. Default  `<empty>`.
-* `groupby {month or category}` Group by month or category. If set a month or category header is added at the start of each group. Default `<empty>`.
+* `paginateby {day, month and/or category}` Paginate by day, month and/or category. If set a day, month and/or category navigation is added to the top of the listing. Default  `<empty>`.
+* `groupby {day, month or category}` Group by day, month or category. If set a day, month or category header is added at the start of each group. Default `<empty>`.
 * `limit {number}` The maximum number of events to show. No maximum when left empty.
 * `production {number}` The ID of a production. Only show events that belong to a particular production.  Default `<empty>`.
 * `season {number}` The ID of a season. Only show events that belong to aproduction of a particular season.  Default `<empty>`.
@@ -43,6 +43,9 @@ Available fields:
 To turn a field into a link, you can add a permalink filter to the placeholder:
 
     {{title|permalink}}
+
+#### Custom fields
+
 ### More examples
 
 Show all upcoming events, grouped by month:
@@ -136,6 +139,8 @@ To turn a field into a link, you can add a permalink filter to the placeholder:
 
     {{title|permalink}}
 
+#### Custom fields
+
 ### More examples
 
 Show all upcoming productions:
@@ -165,3 +170,9 @@ Show the first 10 upcoming productions:
 Show productions in the drama and music categories:
 
     [wpt_productions category="drama,music"]
+
+## Event calendar
+
+A calendar with all upcoming events:
+
+    [wpt_calendar]
