@@ -46,6 +46,10 @@ To turn a field into a link, you can add a permalink filter to the placeholder:
 
 #### Custom fields
 
+If you added a custom field to the productions then you can also use this a a placeholder. To display a custom 'composer' field:
+
+    {{composer}}
+
 ### More examples
 
 Show all upcoming events, grouped by month:
@@ -140,6 +144,10 @@ To turn a field into a link, you can add a permalink filter to the placeholder:
     {{title|permalink}}
 
 #### Custom fields
+
+If you added a custom field to the productions then you can also use this a a placeholder. To display a custom 'composer' field:
+
+    {{composer}}
 
 ### More examples
 
