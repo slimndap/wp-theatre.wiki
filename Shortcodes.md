@@ -11,8 +11,10 @@ Lists all upcoming events:
 * `paginateby {day, month and/or category}` Paginate by day, month and/or category. If set a day, month and/or category navigation is added to the top of the listing. Default  `<empty>`.
 * `groupby {day, month or category}` Group by day, month or category. If set a day, month or category header is added at the start of each group. Default `<empty>`.
 * `limit {number}` The maximum number of events to show. No maximum when left empty.
+* `month {Y-m}` Only show events from a particular month.  Default `<empty>`.
+* `dat {Y-m-d}` Only show events from a particular day.  Default `<empty>`.
 * `production {number}` The ID of a production. Only show events that belong to a particular production.  Default `<empty>`.
-* `season {number}` The ID of a season. Only show events that belong to aproduction of a particular season.  Default `<empty>`.
+* `season {number}` The ID of a season. Only show events that belong to a production of a particular season.  Default `<empty>`.
 * `category {string}` An array of category names (slugs). Only show events that belong to a production within certain categories. Default `<emtpy>`.
 
 ### Template
@@ -79,6 +81,22 @@ Show the first 10 upcoming events:
 Show events in the drama and music categories:
 
     [wpt_events category="drama,music"]
+
+Show all events in September 2014:
+
+    [wpt_events month="2014-09"]
+
+Show all events on September 3rd, 2014:
+
+    [wpt_events day="2014-09-03"]
+
+Show all events for today:
+
+    [wpt_events day="today"]
+
+Show all events for tomorrow:
+
+    [wpt_events day="tomorrow"]
 
 ## Production event listing
 
