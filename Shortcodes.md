@@ -148,7 +148,7 @@ The event listing uses a template to generate the HTML for each event. The defau
 
 It is possible to use your own template by using an enclosing shortcode:
 
-    [wpt_productions]<h3>{{title}}</h3><p>{{datese}}}<br />{{cities}}</p>[/wpt_productions]
+    [wpt_productions]<h3>{{title}}</h3><p>{{dates}}}<br />{{cities}}</p>[/wpt_productions]
 
 Available fields:
 
