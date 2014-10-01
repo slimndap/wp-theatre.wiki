@@ -15,7 +15,7 @@ Lists all upcoming events:
 * `dat {Y-m-d}` Only show events from a particular day.  Default `<empty>`.
 * `production {number}` The ID of a production. Only show events that belong to a particular production.  Default `<empty>`.
 * `season {number}` The ID of a season. Only show events that belong to a production of a particular season.  Default `<empty>`.
-* `category {string}` An array of category names (slugs). Only show events that belong to a production within certain categories. Default `<emtpy>`.
+* `category {string}` A comma-seperated list of categorie names (slugs) and IDs. Only show events that belong to a production within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
 
 ### Template
 
@@ -82,6 +82,10 @@ Show events in the drama and music categories:
 
     [wpt_events category="drama,music"]
 
+Exclude all events from category with ID 2:
+
+    [wpt_events category="-2"]
+
 Show all events in September 2014:
 
     [wpt_events month="2014-09"]
@@ -138,7 +142,7 @@ Lists all productions:
 * `upcoming {true or false}` Only show productions that have upcoming events. Default `false`.
 * `limit {number}` The maximum number of productions to show. No maximum when left empty.
 * `season {number}` The ID of a season. Only show productions of a particular season.  Default `<empty>`.
-* `category {string}` An array of category names (slugs). Only show productions within certain categories. Default `<emtpy>`.
+* `category {string}` A comma-seperated list of categorie names (slugs) and IDs. Only show productions within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
 
 ### Template
 
