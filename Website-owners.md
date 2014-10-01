@@ -12,7 +12,7 @@ If you're a musician then your band is a _production_ and your gigs are the _eve
 To add a listing with all upcoming events to your Wordpress website:
 
 1. Create a new blank page (eg. 'Upcoming events').
-1. Place `[wp_theatre_events]` in the content.
+1. Place `[wpt_events]` in the content.
 1. Publish the page and view it.
 1. Done!
 
