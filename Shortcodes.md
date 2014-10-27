@@ -143,7 +143,10 @@ Lists all productions:
 * `upcoming {true or false}` Only show productions that have upcoming events. Default `false`.
 * `limit {number}` The maximum number of productions to show. No maximum when left empty.
 * `season {number}` The ID of a season. Only show productions of a particular season.  Default `<empty>`.
-* `category {string}` A comma-seperated list of categorie names (slugs) and IDs. Only show productions within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
+* `category_name {string}` A comma-seperated list of categorie names (slugs). Only show productions within certain categories. Default `<emtpy>`.
+* `cat {int}` A comma-seperated list of category IDs. Only show productions within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
+* `post__in {int} A comma-seperated list of post IDs. Only show the productions with one of the IDs. Default `<empty>`.
+* `post__not_in {int} A comma-seperated list of post IDs. Don't show the productions with one of the IDs. Default `<empty>`.
 
 ### Template
 
@@ -208,7 +211,16 @@ Show the first 10 upcoming productions:
 
 Show productions in the drama and music categories:
 
-    [wpt_productions category="drama,music"]
+    [wpt_productions category_name="drama,music"]
+
+Display only the specific productions:
+
+    [wpt_productions post__in="12,13"]
+
+Display all productions but NOT the specified ones:
+
+    [wpt_productions post__not_in="12,13"]
+
 
 ## Event calendar
 
