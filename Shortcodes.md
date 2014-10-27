@@ -11,8 +11,6 @@ Lists all upcoming events:
 * `paginateby {day, month and/or category}` Paginate by day, month and/or category. If set a day, month and/or category navigation is added to the top of the listing. Default  `<empty>`.
 * `groupby {day, month or category}` Group by day, month or category. If set a day, month or category header is added at the start of each group. Default `<empty>`.
 * `limit {number}` The maximum number of events to show. No maximum when left empty.
-* `month {Y-m}` Only show events from a particular month.  Default `<empty>`.
-* `date {Y-m-d}` Only show events from a particular day.  Default `<empty>`.
 * `start {string}` A date/time string. Only show events that start after a certain time. See [strtotime()](http://php.net/manual/en/function.strtotime.php) for some example values. Default `<empty>`.
 * `end {string}` A date/time string. Only show events that end before a certain time. See [strtotime()](http://php.net/manual/en/function.strtotime.php) for some example values. Default `<empty>`.
 * `production {number}` The ID of a production. Only show events that belong to a particular production.  Default `<empty>`.
@@ -91,19 +89,19 @@ Exclude all events from category with ID 2:
 
 Show all events in September 2014:
 
-    [wpt_events month="2014-09"]
+    [wpt_events start="2014-09" end="2014-10"]
 
 Show all events on September 3rd, 2014:
 
-    [wpt_events day="2014-09-03"]
+    [wpt_events start="03-09-2014" end="04-09-2014"]
 
 Show all events for today:
 
-    [wpt_events day="today"]
+    [wpt_events start="today" end="tomorrow"]
 
 Show all events for tomorrow:
 
-    [wpt_events day="tomorrow"]
+    [wpt_events start="tomorrow" end="tomorrow + 1 day"]
 
 ## Production event listing
 
