@@ -15,7 +15,8 @@ Lists all upcoming events:
 * `date {Y-m-d}` Only show events from a particular day.  Default `<empty>`.
 * `production {number}` The ID of a production. Only show events that belong to a particular production.  Default `<empty>`.
 * `season {number}` The ID of a season. Only show events that belong to a production of a particular season.  Default `<empty>`.
-* `category {string}` A comma-seperated list of categorie names (slugs) and IDs. Only show events that belong to a production within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
+* `category_name {string}` A comma-seperated list of categorie names (slugs). Only show events that belong to a production within certain categories. Default `<emtpy>`.
+* `cat {int}` A comma-seperated list if category IDs. Only show events that belong to a production within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
 
 ### Template
 
@@ -80,11 +81,11 @@ Show the first 10 upcoming events:
 
 Show events in the drama and music categories:
 
-    [wpt_events category="drama,music"]
+    [wpt_events category_name="drama,music"]
 
 Exclude all events from category with ID 2:
 
-    [wpt_events category="-2"]
+    [wpt_events cat="-2"]
 
 Show all events in September 2014:
 
