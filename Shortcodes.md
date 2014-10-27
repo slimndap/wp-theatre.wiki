@@ -13,6 +13,8 @@ Lists all upcoming events:
 * `limit {number}` The maximum number of events to show. No maximum when left empty.
 * `month {Y-m}` Only show events from a particular month.  Default `<empty>`.
 * `date {Y-m-d}` Only show events from a particular day.  Default `<empty>`.
+* `start {string}` A date/time string. Only show events that start after a certain time. See [strtotime()](http://php.net/manual/en/function.strtotime.php) for some example values. Default `<empty>`.
+* `end {string}` A date/time string. Only show events that end before a certain time. See [strtotime()](http://php.net/manual/en/function.strtotime.php) for some example values. Default `<empty>`.
 * `production {number}` The ID of a production. Only show events that belong to a particular production.  Default `<empty>`.
 * `season {number}` The ID of a season. Only show events that belong to a production of a particular season.  Default `<empty>`.
 * `category_name {string}` A comma-seperated list of categorie names (slugs). Only show events that belong to a production within certain categories. Default `<emtpy>`.
