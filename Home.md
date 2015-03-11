@@ -12,18 +12,21 @@ Theatre comes with two types of event listings:
 
 You can use a [shortcode](#upcoming-events) to show an event listing in a post or a page.
 
-You can also use the [WP_Theatre](theatre.php) class to add an event listing to your template:
+You can also use the global $wp_theatre variable to add an event listing to your template:
 
 ```PHP
-WP_Theatre::render_events();
+echo $wp_theatre->events->get_html();
 ```
 
 Or generate your own listing:
 
 ```PHP
-$events = WP_Theatre::get_events();
+$args = array(
+    'start' =>'now',
+);
+$events = $wp_theatre->events->get($args);
 foreach ($events as $event) {
-    echo $event->post()->post_title;
+    echo $event->title();
     // do other stuff with your event        
 }
 ```
