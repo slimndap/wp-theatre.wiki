@@ -1,0 +1,10 @@
+## Available extensions
+
+* Ticketmatic for Theater
+* ActiveTickets for Theater
+* Ticketscript for Theater
+
+## Ideas for new extensions
+
+* WordPress SEO for Theater - Pre-fill all SEO fields for productions and add JSON+LD markup for events.
+* Gravity Forms for Theater - Sell your events through a Gravity Form.
