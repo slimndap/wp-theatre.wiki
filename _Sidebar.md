@@ -3,3 +3,4 @@
 * [[Website owners]]
 * [[Theme developers]]
 * [[Shortcodes]]
+* [[Extensions]]
