@@ -145,8 +145,8 @@ Lists all productions:
 * `season {number}` The ID of a season. Only show productions of a particular season.  Default `<empty>`.
 * `category_name {string}` A comma-seperated list of categorie names (slugs). Only show productions within certain categories. Default `<emtpy>`.
 * `cat {int}` A comma-seperated list of category IDs. Only show productions within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
-* `post__in {int} A comma-seperated list of post IDs. Only show the productions with one of the IDs. Default `<empty>`.
-* `post__not_in {int} A comma-seperated list of post IDs. Don't show the productions with one of the IDs. Default `<empty>`.
+* `post__in {int} A` comma-seperated list of post IDs. Only show the productions with one of the IDs. Default `<empty>`.
+* `post__not_in {int}` A comma-seperated list of post IDs. Don't show the productions with one of the IDs. Default `<empty>`.
 
 ### Template
 
