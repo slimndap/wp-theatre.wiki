@@ -17,6 +17,9 @@ Lists all upcoming events:
 * `season {number}` The ID of a season. Only show events that belong to a production of a particular season.  Default `<empty>`.
 * `category_name {string}` A comma-seperated list of categorie names (slugs). Only show events that belong to a production within certain categories. Default `<emtpy>`.
 * `cat {int}` A comma-seperated list if category IDs. Only show events that belong to a production within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
+* `post__in {int} A` comma-seperated list of post IDs. Only show the events with one of the IDs. Default `<empty>`.
+* `post__not_in {int}` A comma-seperated list of post IDs. Don't show the events with one of the IDs. Default `<empty>`.
+
 
 ### Template
 
@@ -102,6 +105,14 @@ Show all events for today:
 Show all events for tomorrow:
 
     [wpt_events start="tomorrow" end="tomorrow + 1 day"]
+
+Display only specific upcoming events:
+
+    [wpt_events post__in="12,13"]
+
+Display all upcoming events but NOT the specified ones:
+
+    [wpt_events post__not_in="12,13"]
 
 ## Production event listing
 
