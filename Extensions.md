@@ -1,6 +1,6 @@
 ## Available extensions
 
-* Ticketmatic for Theater
+* [Ticketmatic for Theater](http://www.slimndap.com/product/ticketmatic-for-wordpress/)
 * [ActiveTickets for Theater](http://www.slimndap.com/product/activetickets-wordpress/)
 * Ticketscript for Theater
 
