@@ -4,3 +4,4 @@
 * [[Theme developers]]
 * [[Shortcodes]]
 * [[Extensions]]
+* [[Theme]]
