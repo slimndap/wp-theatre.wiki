@@ -1,7 +1,7 @@
 The Theater for Wordpress plugin could really benefit from an accompanying theme. Ideally, this theme would be available for free on the [Wordpress.org Theme Directory](https://wordpress.org/themes).
 
 ## Objective
-To design, develop, submit and support a free theme that enables theaters, music venues, cinemas and festival to create a fully functional and beautiful website. The website lists their events, shows details event information and can link to their external ticketing service.
+To design, develop, publish and support a free theme that enables theaters, music venues, cinemas and festival to create a fully functional and beautiful website. The website lists their events, shows detailed event information and can link to their external ticketing service.
 
 ## Features
 
