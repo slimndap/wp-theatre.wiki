@@ -11,4 +11,6 @@ To design, develop, publish and support a free theme that enables theaters, musi
 
 
 ## Help needed
-I am a developer, not a designer. I am therefore looking for a designer that is willing to contribute to the Theater for Wordpress project. I am also interested in developers that like to develop and maintain the theme, but I'm also willing to do this myself.
+I am a developer, not a designer. I am therefore looking for a **designer** that is willing to contribute to the Theater for Wordpress project. 
+
+I am also interested in developers that like to develop and maintain the theme, but I'm also willing to do this myself.
