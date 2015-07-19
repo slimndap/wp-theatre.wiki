@@ -10,3 +10,5 @@
 * Gravity Forms for Theater - Sell your events through a Gravity Form.
 * TimberTheater - Add TimberProduction and TimberEvent objects for use in your twig templates.
 * ACF for Theater - Add ACF fields to the event editor.
+* Series for Theater - Add support for series.
+* Venues for Theater - Add support for venues a scustom post types. See the [forum](https://wordpress.org/support/topic/venue-field-based-on-cpt-instead-of-text?replies=2).
