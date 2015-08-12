@@ -16,4 +16,6 @@
 * Event duplicator
 * Event ticket buttons
 * Events tag filter
-* Production timetable
+* Production timetable (for cinemas)
+* Events timeline (for festivals)
+* Kijkwijzer
