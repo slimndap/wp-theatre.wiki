@@ -18,4 +18,4 @@
 * Events tag filter
 * Production timetable (for cinemas)
 * Events timeline (for festivals)
-* Kijkwijzer
+* [Kijkwijzer](https://en.wikipedia.org/wiki/Television_content_rating_systems#Netherlands)
