@@ -165,7 +165,7 @@ Lists all productions:
 * `cat {int}` A comma-seperated list of category IDs. Only show productions within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
 * `post__in {int} A` comma-seperated list of post IDs. Only show the productions with one of the IDs. Default `<empty>`.
 * `post__not_in {int}` A comma-seperated list of post IDs. Don't show the productions with one of the IDs. Default `<empty>`.
-* `order {asc or desc} Show productions in ascending or descending order. Default `<asc>`.
+* `order {asc or desc}` Show productions in ascending or descending order. Default `<asc>`.
 
 ### Template
 
