@@ -19,7 +19,7 @@ Lists all upcoming events:
 * `cat {int}` A comma-seperated list if category IDs. Only show events that belong to a production within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
 * `post__in {int} A` comma-seperated list of post IDs. Only show the events with one of the IDs. Default `<empty>`.
 * `post__not_in {int}` A comma-seperated list of post IDs. Don't show the events with one of the IDs. Default `<empty>`.
-* `order {asc or desc} Show events in ascending or descending order. Default `<asc>`.
+* `order {asc or desc}` Show events in ascending or descending order. Default `<asc>`.
 
 
 ### Template
