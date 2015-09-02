@@ -1,4 +1,4 @@
-Theatre comes with several shortcodes which can be used to insert content inside posts and pages. 
+Theatre comes with several shortcodes that can be used to insert content inside posts and pages. 
 
 ## Event listing
 
