@@ -8,8 +8,8 @@ Lists all upcoming events:
 
 ### Arguments
 
-* `paginateby {day, month and/or category}` Paginate by day, month and/or category. If set a day, month and/or category navigation is added to the top of the listing. Default  `<empty>`.
-* `groupby {day, month or category}` Group by day, month or category. If set a day, month or category header is added at the start of each group. Default `<empty>`.
+* `paginateby {day, month, year and/or category}` Paginate by day, month and/or category. If set a day, month and/or category navigation is added to the top of the listing. Default  `<empty>`.
+* `groupby {day, month, year or category}` Group by day, month or category. If set a day, month or category header is added at the start of each group. Default `<empty>`.
 * `limit {number}` The maximum number of events to show. No maximum when left empty.
 * `start {string}` A date/time string. Only show events that start after a certain time. See [strtotime()](http://php.net/manual/en/function.strtotime.php) for some example values. Default `<empty>`.
 * `end {string}` A date/time string. Only show events that end before a certain time. See [strtotime()](http://php.net/manual/en/function.strtotime.php) for some example values. Default `<empty>`.
@@ -19,6 +19,7 @@ Lists all upcoming events:
 * `cat {int}` A comma-seperated list if category IDs. Only show events that belong to a production within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
 * `post__in {int} A` comma-seperated list of post IDs. Only show the events with one of the IDs. Default `<empty>`.
 * `post__not_in {int}` A comma-seperated list of post IDs. Don't show the events with one of the IDs. Default `<empty>`.
+* `order {asc or desc} Show events in ascending or descending order. Default `<asc>`.
 
 
 ### Template
@@ -35,16 +36,21 @@ Available fields:
 
 * `{{categories}}`
 * `{{content}}`
-* `{{date}}`
 * `{{datetime}}`
 * `{{duration}}`
+* `{{enddate}}`
+* `{{endtime}}`
 * `{{excerpt}}`
 * `{{location}}`
+* `{{prices}}`
 * `{{remark}}`
+* `{{startdate}}`
+* `{{starttime}}`
 * `{{thumbnail}}`
 * `{{tickets}}`
-* `{{time}}`
+* `{{tickets_url}}`
 * `{{title}}`
+* `{{venue}}`
 
 To turn a field into a link, you can add a permalink filter to the placeholder:
 
@@ -149,15 +155,17 @@ Lists all productions:
 
 ### Arguments
 
-* `paginateby {season and/or category}` Paginate by season and/or category. If set a season and/or category navigation is added to the top of the listing. Default  `<empty>`.
-* `groupby {season or category}` Group by season or category. If set a season or category header is added at the start of each group. Default `<empty>`.
-* `upcoming {true or false}` Only show productions that have upcoming events. Default `false`.
+* `paginateby {day, month, year, season and/or category}` Paginate by month, year, season and/or category. If set, a navigation is added to the top of the listing. Default  `<empty>`.
+* `groupby {day, month, year, season or category}` Group by day, month, year, season or category. If set, a header is added at the start of each group. Default `<empty>`.
 * `limit {number}` The maximum number of productions to show. No maximum when left empty.
+* `start {string}` A date/time string. Only show productions with events that start after a certain time. See [strtotime()](http://php.net/manual/en/function.strtotime.php) for some example values. Default `<empty>`.
+* `end {string}` A date/time string. Only show productions with events that end before a certain time. See [strtotime()](http://php.net/manual/en/function.strtotime.php) for some example values. Default `<empty>`.
 * `season {number}` The ID of a season. Only show productions of a particular season.  Default `<empty>`.
 * `category_name {string}` A comma-seperated list of categorie names (slugs). Only show productions within certain categories. Default `<emtpy>`.
 * `cat {int}` A comma-seperated list of category IDs. Only show productions within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
 * `post__in {int} A` comma-seperated list of post IDs. Only show the productions with one of the IDs. Default `<empty>`.
 * `post__not_in {int}` A comma-seperated list of post IDs. Don't show the productions with one of the IDs. Default `<empty>`.
+* `order {asc or desc} Show productions in ascending or descending order. Default `<asc>`.
 
 ### Template
 
@@ -198,7 +206,7 @@ If you added a custom field to the productions then you can also use this a a pl
 
 Show all upcoming productions:
 
-    [wpt_productions upcoming="1"]
+    [wpt_productions start="now"]
 
 Show all productions, grouped by season:
 
