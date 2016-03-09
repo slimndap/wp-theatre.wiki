@@ -13,11 +13,11 @@ Lists all upcoming events:
 * `limit {number}` The maximum number of events to show. No maximum when left empty.
 * `start {string}` A date/time string. Only show events that start after a certain time. See [strtotime()](http://php.net/manual/en/function.strtotime.php) for some example values. Default `<empty>`.
 * `end {string}` A date/time string. Only show events that end before a certain time. See [strtotime()](http://php.net/manual/en/function.strtotime.php) for some example values. Default `<empty>`.
-* `production {number}` The ID of a production. Only show events that belong to a particular production.  Default `<empty>`.
+* `production {int}` A comma-seperated list of production post IDs. Only show events that belong to a particular production.  Default `<empty>`.
 * `season {number}` The ID of a season. Only show events that belong to a production of a particular season.  Default `<empty>`.
 * `category_name {string}` A comma-seperated list of categorie names (slugs). Only show events that belong to a production within certain categories. Default `<emtpy>`.
 * `cat {int}` A comma-seperated list if category IDs. Only show events that belong to a production within certain categories. Use negative category IDs to exclude a category. Default `<emtpy>`.
-* `post__in {int} A` comma-seperated list of post IDs. Only show the events with one of the IDs. Default `<empty>`.
+* `post__in {int}` A comma-seperated list of post IDs. Only show the events with one of the IDs. Default `<empty>`.
 * `post__not_in {int}` A comma-seperated list of post IDs. Don't show the events with one of the IDs. Default `<empty>`.
 * `order {asc or desc}` Show events in ascending or descending order. Default `<asc>`.
 
@@ -119,6 +119,16 @@ Display only specific upcoming events:
 Display all upcoming events but NOT the specified ones:
 
     [wpt_events post__not_in="12,13"]
+
+Display only upcoming events of a specific production:
+
+    [wpt_events production="123"]
+
+Display only upcoming events of specific productions:
+
+    [wpt_events production="123,456"]
+
+
 
 ## Production event listing
 
