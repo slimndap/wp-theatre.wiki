@@ -47,6 +47,7 @@ Available fields:
 * `{{startdate}}`
 * `{{starttime}}`
 * `{{thumbnail}}`
+* `{{tags}}`
 * `{{tickets}}`
 * `{{tickets_url}}`
 * `{{title}}`
@@ -194,6 +195,8 @@ Available fields:
 * `{{content}}`
 * `{{dates}}`
 * `{{excerpt}}`
+* `{{prices}}`
+* `{{tags}}`
 * `{{thumbnail}}`
 * `{{title}}`
 * `{{summary}}`
