@@ -73,9 +73,23 @@ Show all upcoming events, grouped by month:
 
     [wpt_events groupby="month"]
 
+All possible values for the `groupby` param:
+* `day`
+* `month`
+* `year`
+* `category`
+* `tag`
+
 Show all upcoming events, paginated by category:
 
     [wpt_events paginateby="category"]
+
+All possible values for the `paginateby` param:
+* `day`
+* `month`
+* `year`
+* `category`
+* `tag`
 
 Show all upcoming events, paginated by category and month:
 
@@ -226,9 +240,26 @@ Show all productions, grouped by season:
 
     [wpt_productions upcoming groupby="season"]
 
+All possible values for the `groupby` param:
+* `day`
+* `month`
+* `year`
+* `season`
+* `category`
+* `tag`
+
 Show all productions, paginated by season:
 
     [wpt_productions paginateby="season"]
+
+All possible values for the `paginateby` param:
+* `day`
+* `month`
+* `year`
+* `season`
+* `category`
+* `tag`
+
 
 Show all productions, paginated by season and grouped by category:
 
