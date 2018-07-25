@@ -20,7 +20,7 @@ Lists all upcoming events:
 * `post__in {int}` A comma-seperated list of post IDs. Only show the events with one of the IDs. Default `<empty>`.
 * `post__not_in {int}` A comma-seperated list of post IDs. Don't show the events with one of the IDs. Default `<empty>`.
 * `order {asc or desc}` Show events in ascending or descending order. Default `<asc>`.
-
+* `tag {string}` A tag name (slug). Only show events that belong to a production with a certain tag. Default `<emtpy>`.
 
 ### Template
 
@@ -177,6 +177,7 @@ Lists all productions:
 * `post__in {int} A` comma-seperated list of post IDs. Only show the productions with one of the IDs. Default `<empty>`.
 * `post__not_in {int}` A comma-seperated list of post IDs. Don't show the productions with one of the IDs. Default `<empty>`.
 * `order {asc or desc}` Show productions in ascending or descending order. Default `<asc>`.
+* `tag {string}` A tag name (slug). Only show productions with a certain tag. Default `<emtpy>`.
 
 ### Template
 
