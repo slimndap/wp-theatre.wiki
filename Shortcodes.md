@@ -103,7 +103,7 @@ Show the first 10 upcoming events:
 
     [wpt_events limit="10"]
 
-Show events in the drama and music categories:
+Show events in the drama and music categories, using a comma-seperated list of categorie names (slugs):
 
     [wpt_events category_name="drama,music"]
 
@@ -273,7 +273,7 @@ Show the first 10 upcoming productions:
 
     [wpt_productions limit="10"]
 
-Show productions in the drama and music categories:
+Show productions in the drama and music categories, using a comma-seperated list of categorie names (slugs):
 
     [wpt_productions category_name="drama,music"]
 
