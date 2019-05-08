@@ -30,7 +30,7 @@ The event listing uses a template to generate the HTML for each event. The defau
 
 It is possible to use your own template by using an enclosing shortcode:
 
-    [wpt_events]<h3>{{title}}</h3><p>{{datetime}}}<br />{{location}}</p>[/wpt_events]
+    [wpt_events]<h3>{{title}}</h3><p>{{datetime}}<br />{{location}}</p>[/wpt_events]
 
 Available fields:
 
